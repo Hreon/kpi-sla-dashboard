@@ -1,4 +1,5 @@
 # Dashboard de KPIs y SLA — Atención al Cliente
+<img width="804" height="753" alt="kpisla" src="https://github.com/user-attachments/assets/ea4343ec-ac1a-40f4-bd56-bb151024d7f5" />
 
 Dashboard de indicadores (KPIs) y niveles de servicio (SLA) para un equipo de atención al cliente, construido en Excel con tablas dinámicas de fórmulas (no valores fijos), gráficos y formato condicional — más las consultas SQL equivalentes que calcularían los mismos indicadores directamente desde una base de datos.
 
